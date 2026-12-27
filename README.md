@@ -1,4 +1,4 @@
-### Hola, soy Juan David Cano
+### Hola, soy Juan David Cano Quiceno
 
 **Analista de Inteligencia Comercial y Planeación de Ventas** · Economista · Negociador Internacional
 
@@ -25,7 +25,7 @@ Convierto procesos manuales de planeación y reporte comercial en **modelos y he
 
 ---
 
-### Hi, I'm Juan David Cano
+### Hi, I'm Juan David Cano Quiceno
 
 **Commercial Intelligence & Sales Planning Analyst** · Economist · International Negotiator
 
